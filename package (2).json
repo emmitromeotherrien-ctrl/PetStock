@@ -1,0 +1,13 @@
+{
+  "name": "petstock",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PetStock - a virtual Pet Simulator 99 pet stock market",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
